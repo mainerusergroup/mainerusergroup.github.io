@@ -20,17 +20,17 @@ The talks this year were:
 | Month            | Speaker          | Talk                                                                                      |
 |------------------|------------------|-------------------------------------|
 | June             | Nick Lisac       | Talk to Your Own Computer, Not the Cloud: Truly Local LLMs                                |
-| July             | Emil Hvitfeldt   | Moving the modeling into the database with {orbital}                                      |
+| July             | Emil Hvitfeldt   | [Moving the modeling into the database with {orbital}](https://emilhvitfeldt.github.io/talk-orbital-maineR/#/section)                                      |
 | August/September | Christine Parker | R is for Advocacy: From data to decision-makers                                           |
-| October          | Cara Thompson    | On message and on brand: design tips and ggplot2 tricks for conversation-starting dataviz |
+| October          | Cara Thompson    | [On message and on brand: design tips and ggplot2 tricks for conversation-starting dataviz](https://www.cararthompson.com/talks/on-message-on-brand-dataviz/) |
 
-Our October talk with Cara was also cross-advertised with the Boston UseR group.
+Our [October talk with Cara](https://www.cararthompson.com/talks/on-message-on-brand-dataviz/) was also cross-advertised with the Boston UseR group.
 
 ## Online talks versus in-person socials
 
 Running both formats side by side taught us a lot.
 
-**Online talks** drew between 3 and 17 people. I really enjoyed all the topics (like {orbital} and in-database modeling or a deep dive into ggplot2 design) but it did feel a bit like pulling teeth to drum up interest in the online sessions. There seems to be less demand for introductory tutorials than there used to be, which is probably due to a huge reliance on LLMs for getting started. That worries me. I know how much groups like this helped me get going (and continue to help me), and I don't want newcomers to miss out on that. I'd love to hear from other R users about their thoughts on this.
+**Online talks** drew between 3 and 17 people. I really enjoyed all the topics (like [{orbital} and in-database modeling](https://emilhvitfeldt.github.io/talk-orbital-maineR/#/section) or [a deep dive into ggplot2 design](https://www.cararthompson.com/talks/on-message-on-brand-dataviz/)) but it did feel a bit like pulling teeth to drum up interest in the online sessions. There seems to be less demand for introductory tutorials than there used to be, which is probably due to a huge reliance on LLMs for getting started. That worries me. I know how much groups like this helped me get going (and continue to help me), and I don't want newcomers to miss out on that. I'd love to hear from other R users about their thoughts on this.
 
 **In-person socials** had a good turnout in the spring. I think people in Maine are itching to see each other after the winter. Turnout dropped off over the summer, and I think we could be better at organizing and promoting those events. That is on me, and something I want to improve for 2027.
 
