@@ -1,0 +1,61 @@
+---
+title: "Looking Back at 2026, and Ahead to 2027"
+author: "Dave Baker"
+date: 2026-12-06
+categories: [reflection]
+---
+
+It has been a busy year for the MaineR Users Group, and I wanted to take a moment to reflect it. This was also my first year as the group's organizer. First off, thank you to everyone who came out, gave a talk, or just showed up for a beer and a chat about R.
+
+## The year in events
+
+We re-launched the group after a bit of period of being dormant in March with a kickoff at Novare Res Bier Cafe in Portland, where we asked what you wanted from the group in 2026. The answer was a mix of socials, talks, and conversation, so that is what we tried to build:
+
+-   **March and April:** a kickoff night and a guided-discussion meetup.
+-   **May:** a show-and-tell on using LLMs inside your IDE and data science workflow, including a look at using Claude in Positron.
+-   **June to October:** a monthly pairing of an online talk in the afternoon and an in-person social in the evening.
+
+The talks this year were:
+
+| Month            | Speaker          | Talk                                                                                      |
+|------------------|------------------|-------------------------------------|
+| June             | Nick Lisac       | Talk to Your Own Computer, Not the Cloud: Truly Local LLMs                                |
+| July             | Emil Hvitfeldt   | Moving the modeling into the database with {orbital}                                      |
+| August/September | Christine Parker | R is for Advocacy: From data to decision-makers                                           |
+| October          | Cara Thompson    | On message and on brand: design tips and ggplot2 tricks for conversation-starting dataviz |
+
+Our October talk with Cara was also cross-advertised with the Boston UseR group.
+
+## Online talks versus in-person socials
+
+Running both formats side by side taught us a lot.
+
+**Online talks** drew between 3 and 17 people. I really enjoyed all the topics (like {orbital} and in-database modeling or a deep dive into ggplot2 design) but it did feel a bit like pulling teeth to drum up interest in the online sessions. There seems to be less demand for introductory tutorials than there used to be, which is probably due to a huge reliance on LLMs for getting started. That worries me. I know how much groups like this helped me get going (and continue to help me), and I don't want newcomers to miss out on that. I'd love to hear from other R users about their thoughts on this.
+
+**In-person socials** had a good turnout in the spring. I think people in Maine are itching to see each other after the winter. Turnout dropped off over the summer, and I think we could be better at organizing and promoting those events. That is on me, and something I want to improve for 2027.
+
+## What worked best
+
+In my opinion, the most successful sessions were the ones about big questions related to LLMs and AI. That is of course not R specific, but we happen to be living in that time, and it is what people seem to want to talk about. The May show-and-tell on LLMs and discussing the paper on human versus machine cognition and Nick Lisac's talk on running local LLMs both fit this well and were well attended.
+
+I'll be thinking about future ideas that combine this with R and the wider data science world. A few I'd like to try:
+
+-   Using LLMs to write better C++ or Rust for R packages and make them fast?
+-   A talk on responsible ways to think about using LLMs in Positron for exploratory data analysis.
+-   Real demonstrations from someone more experienced, so we can see what is kept and what is lost when you work with LLMs directly in your IDE.
+
+If any of these sound interesting, or you have your own idea, let me know. I also know there's a big overlap between R users and academics, which makes me wonder if it'd be interesting to try to recruit for some deep nerd dive talks. I also would like to have some people come to speak from the world of sports. So if that's you or you know someone in that department, please let me know.
+
+## A winter break
+
+We probably won't hold events in December or January. We'll be back in 2027, and the pause gives me time to plan, try to find new speakers, and acknowledges that people are usually quite busy from Thanksgiving onwards.
+
+We are already in conversation with some of the local universities, and with people we almost booked last year but couldn't make work. If you would like to speak, or you know someone who should, please see our [Give A Talk](../../future_presenters.qmd) page.
+
+## Where we want to go
+
+The way we write code has changed a lot, and it keeps changing. AI assistants, new tools, and new IDEs are all part of daily work now. I think that is mostly a good thing, but it does mean the path into R looks different for someone starting out today than it did for many of us. I'm even using an LLM to help me draft out a blog post, something I've never done before. And don't know how I feel about. I mean it got a lot of the facts right and all I am feeling like I am doing is peppering in my thoughts and opinions.
+
+In 2027 I do want to focus on connecting a younger generation of students and early-career people with all things R. I want to hear from them, but also know that if you're at university now, you were probably in high school during the pandemic, which means you might not even know that several years ago we had a pretty vibrant line community coming together to learn together (used an LLM to help me update the former events page to show this off!). At the same time, we want to hold on to what drew many of us to R in the first place: a friendly, curious, welcoming community that is happy to answer questions.
+
+Keep an eye on our [Events](../../yearly_events.qmd) page and our [Meetup group](https://www.meetup.com/maine-r-users-group/) for 2027 dates. Thanks again for a great year, and happy holidays.

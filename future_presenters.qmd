@@ -1,5 +1,5 @@
 ---
-title: "Call for Presentations"
+title: "Give A Talk"
 about:
   template: trestles
   links:

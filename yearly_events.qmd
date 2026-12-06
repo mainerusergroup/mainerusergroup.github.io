@@ -1,66 +1,53 @@
 ---
 title: "Events"
-about:
-  template: trestles
-  links:
-    - icon: linkedin
-      href: https://www.linkedin.com/groups/9298359
-    - icon: envelope-fill
-      href: maine.r.user.group@gmail.com
-    - icon: mastodon
-      href: https://www.meetup.com/maine-r-users-group/
+page-layout: full
 ---
 
-### Want to give talk at a MaineR Event?
+```{r setup, include=FALSE}
+library(dplyr)
 
-Based off feedback from the start of the year survey we are hoping to plan a mix on social, virtual, workshop, and in-person events all throughout the year! (Maybe even multiple a month!).
+meetup_past <- "https://www.meetup.com/maine-r-users-group/events/past/"
 
-Here is the current **2024** event calender:
+events <- read.csv("events.csv", stringsAsFactors = FALSE) |>
+  mutate(
+    date = as.Date(date),
+    location = ifelse(is.na(address) | address == "", venue, paste0(venue, ", ", address)),
+    link = paste0("[Meetup](", ifelse(is.na(meetup_url) | meetup_url == "", meetup_past, meetup_url), ")"),
+    day = format(date, "%a %b %d, %Y")
+  )
 
+show_events <- function(df) {
+  df |>
+    transmute(Date = day, Time = time, Event = title, Location = location, Link = link) |>
+    knitr::kable(format = "markdown")
+}
+```
 
+All times are Eastern. Event details and RSVPs are on our [Meetup page](https://www.meetup.com/maine-r-users-group/). You can also find us on [LinkedIn](https://www.linkedin.com/groups/9298359) or by [email](mailto:maine.r.user.group@gmail.com).
 
--   
+## Upcoming
 
-    ## **January**
+```{r upcoming, echo=FALSE, results='asis'}
+upcoming <- events |> filter(date >= Sys.Date()) |> arrange(date)
 
--   
+if (nrow(upcoming) == 0) {
+  cat("The MaineR Users Group will restart in 2027! Check our [Meetup page](https://www.meetup.com/maine-r-users-group/events/) for updates.\n")
+} else {
+  print(show_events(upcoming))
+}
+```
 
-    ## **February**
+## Past
 
--   
+```{r past, echo=FALSE, results='asis'}
+past <- events |> filter(date < Sys.Date()) |> arrange(desc(date))
 
-    ## **March**
-
--   
-
-    ## **April**
-
--   
-
-    ## **May**
-
--   
-
-    ## **July**
-
-    -   Watershed Project with Penobscot Nation (Location, TBD)
-
--   
-
-    ## **September**
-
--   
-
-    ## **October**
-
--   
-
-    ## **December**
-
-To RSVP to one of our events, check out our [MeetUp](https://www.meetup.com/maine-r-users-group/members/?op=leaders) page.
+for (yr in unique(format(past$date, "%Y"))) {
+  cat("\n\n### ", yr, "\n\n", sep = "")
+  print(show_events(past |> filter(format(date, "%Y") == yr)))
+}
+```
 
 ```{r echo=FALSE}
-
-knitr::include_graphics("maine_r_user_logo_white_background4.png")
-
+knitr::include_graphics("maine_r_user_logo_white_background4.png", dpi = 300)
 ```
